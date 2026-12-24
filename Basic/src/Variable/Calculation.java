@@ -19,7 +19,7 @@ public class Calculation {
 		double result=a*b;
 		System.out.println("Multiplivation is:"+result);
 	}
-public static void main(String[]args) {
+public static void main(String[]args) {       
 	Calculation cal=new Calculation();
 	cal.a=40;
 	cal.b=20;
